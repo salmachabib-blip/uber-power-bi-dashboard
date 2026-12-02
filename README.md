@@ -25,3 +25,13 @@ Download the file and open it using Power BI Desktop to explore the report.
 
 ## Project Context
 Academic project 
+
+## Dashboard Preview
+
+### Overview Analysis
+![Uber Dashboard Overview](screenshots/uber-dashboard-overview.png)
+
+### Data Model
+![Data Model Relationships - Part 1](screenshots/data-model-relationships-1.png)
+
+![Data Model Relationships - Part 2](screenshots/data-model-relationships-2.png)
