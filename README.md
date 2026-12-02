@@ -29,9 +29,9 @@ Academic project
 ## Dashboard Preview
 
 ### Overview Analysis
-![Uber Dashboard Overview](screenshots/uber-dashboard-overview.png)
+![Uber Dashboard Overview](uber-dashboard-overview.png)
 
 ### Data Model
-![Data Model Relationships - Part 1](screenshots/data-model-relationships-1.png)
+![Data Model Relationships - Part 1](data-model-relationships-1.png)
 
-![Data Model Relationships - Part 2](screenshots/data-model-relationships-2.png)
+![Data Model Relationships - Part 2](data-model-relationships-2.png)
